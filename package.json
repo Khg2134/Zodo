@@ -1,0 +1,25 @@
+{
+  "name": "zodo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "bin": {
+    "zodo": "./bin/index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3",
+    "figlet": "^1.11.0",
+    "marked": "^5.1.2",
+    "marked-terminal": "^5.2.0",
+    "yargs": "^18.0.0-candidate.7"
+  }
+}
